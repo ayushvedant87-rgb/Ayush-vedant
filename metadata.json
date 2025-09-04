@@ -1,0 +1,8 @@
+{
+  "name": "Copy of SpicyDaddy AI",
+  "description": "A sleek, multimodal AI assistant for chat, image generation, code help, and creative tasks, featuring a stylish dark-mode interface with spicy-themed accents.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
